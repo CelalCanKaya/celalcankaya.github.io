@@ -164,15 +164,11 @@ xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+undertone.com, 4325, RESELLER
 
 # Liftoff (Vungle)
 vungle.com, 6b25bd87f164113c6586b2c5, DIRECT, c107d686becd2d77
 liftoff.ai, 6b25bd87f164113c6586b2c5, DIRECT, c107d686becd2d77
-
-# Unity Ads (eksik reseller satırı)
-undertone.com, 4325, RESELLER
-
-# Liftoff (Vungle) reseller satırları
 33across.com, 001Pg0000197KcKIAU, RESELLER, bbea06d9c4d2853c
 contextweb.com, 562852, RESELLER, 89ff185a4c4e857c
 media.net, 8CU12AQ1Y, RESELLER
